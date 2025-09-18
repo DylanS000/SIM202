@@ -1,0 +1,62 @@
+PointDeDepart
+0 6
+PointArrivee
+12.5 4
+NombreObstacles
+8
+Obstacle1
+6
+2 7
+2 5
+4 4
+6 5
+6 7
+4 9
+Obstacle2
+4
+7 4
+7 1
+10 1
+10 4
+Obstacle3
+3
+11 5
+12 7
+10 7
+Obstacle4
+3
+13 8
+15 9
+13 10
+Obstacle5
+4
+14 4
+17 5
+18 8
+15 7
+Obstacle6
+10
+7 8
+8 10
+9 8
+10 10
+12 10
+10 11
+9 13
+8 11
+6 11
+7 10
+Obstacle7
+6
+14 0
+26 0
+26 6
+24 6
+22 2
+14 2
+Obstacle8
+4
+18 10
+24 8
+26 12
+18 12
